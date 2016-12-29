@@ -2,7 +2,7 @@
 
 
 
- ![ROS-Graph-layer-structure](img\ROS-Graph-layer-structure.jpg)
+ ![ROS-Graph-layer-structure](https://github.com/knowledge-warehousing/ROS-introduction/blob/master/img/ROS-Graph-layer-structure.jpg?raw=true)
 
 The following are abstracts of each graph’s concepts:
 
