@@ -273,7 +273,9 @@
 
 查看信息
 
-`rosbag info NAMErosbag play NAME`
+`rosbag info NAME`
+
+`rosbag play NAME`
 
 
 
