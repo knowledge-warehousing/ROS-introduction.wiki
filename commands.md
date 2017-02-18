@@ -185,7 +185,9 @@
 
 `rostopic list -v`
 
+查看frame id
 
+`rostopic echo /first -n 1 --noarr 找到frame id`
 
 查看更多信息
 
